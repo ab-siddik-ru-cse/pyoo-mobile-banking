@@ -8,7 +8,7 @@ loginButton.addEventListener('click',function(){
     const pinNumber = inputPin.value;
     // condition checking
     if(phoneNumber==='01797396374' && pinNumber ==='5295'){
-        window.location.assign('/home.html');
+        window.location.assign('./pages/home.html');
     }
     else{
         alert('Login Failed.');
